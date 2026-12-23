@@ -36,6 +36,10 @@ After evaluating their performance, the GRU model was selected for the final pre
 - HTML
 - CSS
 
+Live Demo: https://emosense-ai-uo1p.onrender.com
+
+A machine learning-based text emotion detection web application that predicts emotions from user-input text.
+
 ## Limitations
 
 EmoSense AI is a learning-based emotion classification system and may not interpret every sentence perfectly. In particular, it can sometimes struggle with negation and context.
